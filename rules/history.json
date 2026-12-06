@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-05T02:56:26.233203+00:00",
+  "last_update": "2026-12-06T02:26:36.572658+00:00",
   "categories": {
     "diy_direct": {
       "domain": [
@@ -11879,6 +11879,8 @@
         "DOMAIN,notebooklm-pa.googleapis.com",
         "DOMAIN,notebooklm.googleapis.com",
         "DOMAIN,o1158394.ingest.us.sentry.io",
+        "DOMAIN,o207216.ingest.sentry.io",
+        "DOMAIN,o207216.ingest.us.sentry.io",
         "DOMAIN,o33249.ingest.sentry.io",
         "DOMAIN,o33249.ingest.us.sentry.io",
         "DOMAIN,openai.qualtrics.com",
@@ -12074,6 +12076,7 @@
         "DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net",
         "DOMAIN-SUFFIX,openai.org",
         "DOMAIN-SUFFIX,openaiapi-site.azureedge.net",
+        "DOMAIN-SUFFIX,openaimerge.com",
         "DOMAIN-SUFFIX,openart.ai",
         "DOMAIN-SUFFIX,openclaw.ai",
         "DOMAIN-SUFFIX,opencode.ai",
@@ -12089,6 +12092,7 @@
         "DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com",
         "DOMAIN-SUFFIX,qoder.com",
         "DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com",
+        "DOMAIN-SUFFIX,searchgpt.com",
         "DOMAIN-SUFFIX,sider.ai",
         "DOMAIN-SUFFIX,smoot.apple.com",
         "DOMAIN-SUFFIX,sora.com",
