@@ -1,6 +1,6 @@
 # 🔄 规则更新报告
 
-**⏰ 更新时间：** `2026-12-08 15:08:53`  
+**⏰ 更新时间：** `2026-12-09 13:55:37`  
 **📊 运行状态：** `✅ 成功`
 
 
@@ -104,12 +104,12 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| Blackmatrix-AppStore | ✅ | 2 |
-| Blackmatrix-Apple | ✅ | 20 |
-| Blackmatrix-AppleMusic | ✅ | 9 |
-| Blackmatrix-iCloud | ✅ | 61 |
 | QuixoticHeart-AppleCN | ✅ | 170 |
+| Blackmatrix-AppleMusic | ✅ | 9 |
+| Blackmatrix-AppStore | ✅ | 2 |
 | Blackmatrix-AppleTV | ✅ | 7 |
+| Blackmatrix-Apple | ✅ | 20 |
+| Blackmatrix-iCloud | ✅ | 61 |
 
 ### 🏷️ Cloud-Services
 
@@ -143,36 +143,36 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| ByteDance | ✅ | 371 |
-| Tencent | ✅ | 20 |
 | WeChat | ✅ | 330 |
 | BiliBili | ✅ | 123 |
-| Alibaba | ✅ | 57 |
 | AliPay | ✅ | 21 |
-| Baidu | ✅ | 251 |
-| XiaoHongShu | ✅ | 4 |
-| NetEase | ✅ | 146 |
-| MeiTuan | ✅ | 7 |
+| Alibaba | ✅ | 57 |
+| Tencent | ✅ | 20 |
+| ByteDance | ✅ | 371 |
 | DouYin | ✅ | 13 |
+| XiaoHongShu | ✅ | 4 |
+| Baidu | ✅ | 251 |
+| NetEase | ✅ | 146 |
 | Weibo | ✅ | 4 |
-| Zhihu | ✅ | 7 |
 | Pinduoduo | ✅ | 3 |
+| MeiTuan | ✅ | 7 |
 | XianYu | ✅ | 16 |
+| DouBan | ✅ | 3 |
 | XieCheng | ✅ | 29 |
 | Keep | ✅ | 5 |
-| GaoDe | ✅ | 9 |
-| NGA | ✅ | 4 |
-| DouBan | ✅ | 3 |
-| 115 | ✅ | 10 |
-| Hupu | ✅ | 12 |
 | Kingsoft | ✅ | 256 |
-| ChinaMobile | ✅ | 38 |
-| China | ✅ | 32 |
-| ChinaMedia | ✅ | 405 |
-| ChinaUnicom | ✅ | 34 |
-| Direct | ✅ | 231 |
-| ASN-China | ✅ | 5076 |
 | ChinaTelecom | ✅ | 83 |
+| China | ✅ | 32 |
+| ASN-China | ✅ | 5076 |
+| Zhihu | ✅ | 7 |
+| GaoDe | ✅ | 9 |
+| ChinaMobile | ✅ | 38 |
+| ChinaMedia | ✅ | 405 |
+| Direct | ✅ | 231 |
+| 115 | ✅ | 10 |
+| ChinaUnicom | ✅ | 34 |
+| Hupu | ✅ | 12 |
+| NGA | ✅ | 4 |
 | ChinaIPsBGP | ✅ | 3916 |
 
 ### 🏷️ Crypto
@@ -258,17 +258,17 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| Blackmatrix-Discord | ✅ | 29 |
+| Blackmatrix-Reddit | ✅ | 8 |
 | Blackmatrix-TikTok | ✅ | 34 |
+| Blackmatrix-Discord | ✅ | 29 |
+| Blackmatrix-Pinterest | ✅ | 23 |
 | Blackmatrix-Line | ✅ | 24 |
 | Blackmatrix-LinkedIn | ✅ | 12 |
-| Blackmatrix-Pinterest | ✅ | 23 |
 | Blackmatrix-Dropbox | ✅ | 17 |
 | Blackmatrix-Notion | ✅ | 6 |
-| Blackmatrix-Global | ✅ | 155 |
-| Blackmatrix-Reddit | ✅ | 8 |
-| Blackmatrix-Proxy | ✅ | 126 |
 | Blackmatrix-Tumblr | ✅ | 3 |
+| Blackmatrix-Proxy | ✅ | 126 |
+| Blackmatrix-Global | ✅ | 155 |
 
 ### 🏷️ Foreign-Streaming
 
@@ -286,18 +286,18 @@
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
 | Blackmatrix-Disney | ✅ | 172 |
+| Blackmatrix-Netflix | ✅ | 1156 |
+| Blackmatrix-HBO | ✅ | 47 |
 | Blackmatrix-Spotify | ✅ | 29 |
 | Blackmatrix-GlobalMedia | ✅ | 951 |
-| Blackmatrix-HBO | ✅ | 47 |
-| Blackmatrix-Netflix | ✅ | 1156 |
-| Blackmatrix-Hulu | ✅ | 58 |
 | Blackmatrix-PrimeVideo | ✅ | 16 |
-| Blackmatrix-Niconico | ✅ | 9 |
 | Blackmatrix-Twitch | ✅ | 21 |
-| Blackmatrix-LineTV | ✅ | 8 |
+| Blackmatrix-Hulu | ✅ | 58 |
+| Blackmatrix-Niconico | ✅ | 9 |
 | Blackmatrix-KKTV | ✅ | 4 |
-| Blackmatrix-AbemaTV | ✅ | 23 |
 | Blackmatrix-Bahamut | ✅ | 7 |
+| Blackmatrix-AbemaTV | ✅ | 23 |
+| Blackmatrix-LineTV | ✅ | 8 |
 
 ### 🏷️ Game
 
@@ -314,13 +314,13 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
+| Blackmatrix-Game | ✅ | 612 |
 | Blackmatrix-Epic | ✅ | 15 |
 | QuixoticHeart-Games | ✅ | 1053 |
-| Blackmatrix-Blizzard | ✅ | 62 |
-| Blackmatrix-Ubisoft | ✅ | 1 |
-| Blackmatrix-Game | ✅ | 612 |
 | Blackmatrix-EA | ✅ | 165 |
+| Blackmatrix-Blizzard | ✅ | 62 |
 | Blackmatrix-Riot | ✅ | 55 |
+| Blackmatrix-Ubisoft | ✅ | 1 |
 
 ### 🏷️ Game-CN
 
@@ -348,9 +348,9 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
+| Blackmatrix-Xbox | ✅ | 42 |
 | Blackmatrix-Nintendo | ✅ | 126 |
 | Blackmatrix-PlayStation | ✅ | 4 |
-| Blackmatrix-Xbox | ✅ | 42 |
 
 ### 🏷️ GitHub
 
@@ -368,8 +368,8 @@
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
 | Blackmatrix-GitHub | ✅ | 31 |
-| Blackmatrix-GitLab | ✅ | 6 |
 | Blackmatrix-Atlassian | ✅ | 5 |
+| Blackmatrix-GitLab | ✅ | 6 |
 
 ### 🏷️ Google
 
@@ -386,8 +386,8 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| Blackmatrix-GoogleDrive | ✅ | 5 |
 | Blackmatrix-Google | ✅ | 695 |
+| Blackmatrix-GoogleDrive | ✅ | 5 |
 
 ### 🏷️ Meta
 
@@ -423,8 +423,8 @@
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
 | Blackmatrix-Microsoft | ✅ | 668 |
-| Blackmatrix-OneDrive | ✅ | 16 |
 | Blackmatrix-Teams | ✅ | 4 |
+| Blackmatrix-OneDrive | ✅ | 16 |
 
 ### 🏷️ Payment
 
