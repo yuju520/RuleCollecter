@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-12T11:14:19.101923+00:00",
+  "last_update": "2026-12-13T09:09:38.702610+00:00",
   "categories": {
     "diy_direct": {
       "domain": [
@@ -11842,12 +11842,17 @@
       "domain": [
         "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
         "DOMAIN,ai.google.dev",
+        "DOMAIN,aicode.clients.google.com",
+        "DOMAIN,aicode.clients6.google.com",
+        "DOMAIN,alkalicore-pa.clients.google.com",
         "DOMAIN,alkalicore-pa.clients6.google.com",
+        "DOMAIN,alkalimakersuite-pa.clients.google.com",
         "DOMAIN,alkalimakersuite-pa.clients6.google.com",
         "DOMAIN,anthropic-com.ghost.io",
         "DOMAIN,anthropic.com.cdn.cloudflare.net",
         "DOMAIN,antigravity-pa.googleapis.com",
         "DOMAIN,antigravity.googleapis.com",
+        "DOMAIN,antigravity.static.usercontent.goog",
         "DOMAIN,api.github.com",
         "DOMAIN,api.statsig.com",
         "DOMAIN,api.together.xyz",
@@ -11894,6 +11899,7 @@
         "DOMAIN,production-openaicom-storage.azureedge.net",
         "DOMAIN,servd-anthropic-website.b-cdn.net",
         "DOMAIN,sydney.bing.com",
+        "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com",
         "DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com",
         "DOMAIN,www.bing.com",
         "DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com",
@@ -11924,6 +11930,7 @@
         "DOMAIN-SUFFIX,anthropic.team",
         "DOMAIN-SUFFIX,antigravity-unleash.goog",
         "DOMAIN-SUFFIX,antigravity.google",
+        "DOMAIN-SUFFIX,antigravity.google.com",
         "DOMAIN-SUFFIX,antspace.dev",
         "DOMAIN-SUFFIX,anythingllm.com",
         "DOMAIN-SUFFIX,apis.google.com",
@@ -12092,6 +12099,7 @@
         "DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com",
         "DOMAIN-SUFFIX,qoder.com",
         "DOMAIN-SUFFIX,qwen.ai",
+        "DOMAIN-SUFFIX,qwen.com",
         "DOMAIN-SUFFIX,qwenlm.ai",
         "DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com",
         "DOMAIN-SUFFIX,searchgpt.com",
