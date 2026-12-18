@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-17T01:49:27.787270+00:00",
+  "last_update": "2026-12-18T00:47:26.852693+00:00",
   "categories": {
     "diy_direct": {
       "domain": [
@@ -12083,6 +12083,7 @@
         "DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net",
         "DOMAIN-SUFFIX,openai.org",
         "DOMAIN-SUFFIX,openaiapi-site.azureedge.net",
+        "DOMAIN-SUFFIX,openaifoundation.org",
         "DOMAIN-SUFFIX,openaimerge.com",
         "DOMAIN-SUFFIX,openart.ai",
         "DOMAIN-SUFFIX,openclaw.ai",
@@ -12109,6 +12110,7 @@
         "DOMAIN-SUFFIX,spicywriter.com",
         "DOMAIN-SUFFIX,stitch.withgoogle.com",
         "DOMAIN-SUFFIX,syntx.ai",
+        "DOMAIN-SUFFIX,tabbit.ai",
         "DOMAIN-SUFFIX,talkai.info",
         "DOMAIN-SUFFIX,tapnow.ai",
         "DOMAIN-SUFFIX,themeforest.net",
@@ -17078,6 +17080,7 @@
     },
     "steam": {
       "domain": [
+        "DOMAIN,alibaba.cdn.steampipe.steamcontent.com",
         "DOMAIN,blzdist-d3.necdn.leihuo.netease.com",
         "DOMAIN,blzdist-di.necdn.leihuo.netease.com",
         "DOMAIN,blzdist-hs.necdn.leihuo.netease.com",
@@ -17169,7 +17172,6 @@
         "DOMAIN-SUFFIX,nn.com",
         "DOMAIN-SUFFIX,nnbooster.com",
         "DOMAIN-SUFFIX,oojsq.com",
-        "DOMAIN-SUFFIX,pdl.wow.battlenet.com.cn",
         "DOMAIN-SUFFIX,playartifact.com",
         "DOMAIN-SUFFIX,qiyou.cn",
         "DOMAIN-SUFFIX,rmbgame.net",
@@ -17267,14 +17269,12 @@
         "DOMAIN,blzdist-phx.necdn.leihuo.netease.com",
         "DOMAIN,blzdist-wow.necdn.leihuo.netease.com",
         "DOMAIN,c.ppy.sh",
-        "DOMAIN,client.hikarifield.co.jp",
         "DOMAIN,d1unuk07s6td74.cloudfront.net",
         "DOMAIN,d348twzf7a8p5.cloudfront.net",
         "DOMAIN,datarouter.apps.netherrealm.com",
         "DOMAIN,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com",
         "DOMAIN,dl.delivery.mp.microsoft.com",
         "DOMAIN,dlgarenanow-a.akamaihd.net",
-        "DOMAIN,download.hikarifield.co.jp",
         "DOMAIN,doy2mn9upadnk.cloudfront.net",
         "DOMAIN,eaasserts-a.akamaihd.net",
         "DOMAIN,epicgames-download1-1251447533.file.myqcloud.com",

@@ -1,3 +1,4 @@
+DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 DOMAIN,blzdist-d3.necdn.leihuo.netease.com
 DOMAIN,blzdist-di.necdn.leihuo.netease.com
 DOMAIN,blzdist-hs.necdn.leihuo.netease.com
@@ -89,7 +90,6 @@ DOMAIN-SUFFIX,nintendoswitch.com.cn
 DOMAIN-SUFFIX,nn.com
 DOMAIN-SUFFIX,nnbooster.com
 DOMAIN-SUFFIX,oojsq.com
-DOMAIN-SUFFIX,pdl.wow.battlenet.com.cn
 DOMAIN-SUFFIX,playartifact.com
 DOMAIN-SUFFIX,qiyou.cn
 DOMAIN-SUFFIX,rmbgame.net
