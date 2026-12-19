@@ -4,12 +4,12 @@
 <!-- RULES_STATS_START -->
 ## 📈 规则统计
 
-**🕒 更新时间：** `2026-12-18 08:47:26`
+**🕒 更新时间：** `2026-12-19 08:41:35`
 
 | 分类 | Meta (MRS) | Surge/Loon/Egern (List) |
 |:-----|----------:|-----------------------:|
-| AI/domain | [📥 Download](rules/meta/domain/ai.mrs) (287) | [📥 Download](rules/surge/domain/ai.list) (287) |
-| Apple/domain | [📥 Download](rules/meta/domain/apple.mrs) (253) | [📥 Download](rules/surge/domain/apple.list) (253) |
+| AI/domain | [📥 Download](rules/meta/domain/ai.mrs) (286) | [📥 Download](rules/surge/domain/ai.list) (286) |
+| Apple/domain | [📥 Download](rules/meta/domain/apple.mrs) (252) | [📥 Download](rules/surge/domain/apple.list) (252) |
 | Apple/ipcidr | [📥 Download](rules/meta/ipcidr/apple.mrs) (13) | [📥 Download](rules/surge/ipcidr/apple.list) (13) |
 | Cloud-Services/domain | [📥 Download](rules/meta/domain/cloud-services.mrs) (43) | [📥 Download](rules/surge/domain/cloud-services.list) (43) |
 | Cloud-Services/ipcidr | [📥 Download](rules/meta/ipcidr/cloud-services.mrs) (22) | [📥 Download](rules/surge/ipcidr/cloud-services.list) (22) |
