@@ -1,6 +1,6 @@
 # 🔄 规则更新报告
 
-**⏰ 更新时间：** `2026-12-25 09:28:00`  
+**⏰ 更新时间：** `2026-12-26 09:22:04`  
 **📊 运行状态：** `✅ 成功`
 
 
@@ -14,13 +14,13 @@
 | ✅ 成功获取 | `98` |
 | ❌ 失败获取 | `0` |
 | 📂 处理分类数 | `26` |
-| 🔄 变化分类数 | `1` |
+| 🔄 变化分类数 | `3` |
 
 ### 规则数量统计
 
 | 规则类型 | 原始总数 | 去重后数量 |
 |:---------|--------:|----------:|
-| 🌐 域名规则 | `8692` | `7687` |
+| 🌐 域名规则 | `8915` | `7913` |
 | 🔢 IP规则 | `11775` | `11538` |
 
 ---
@@ -30,7 +30,7 @@
 | 分类 | 🌐 域名规则 | 🔢 IP规则 |
 |:-----|-----------:|----------:|
 | Adult | **+0 -0** | **+0 -0** |
-| AI | **+0 -0** | **+0 -0** |
+| AI | **+9 -5** | **+0 -0** |
 | Apple | **+0 -0** | **+0 -0** |
 | Cloud-Services | **+0 -0** | **+0 -0** |
 | China-Services | **+0 -0** | **+0 -0** |
@@ -40,7 +40,7 @@
 | DIY-Custom-Proxy | **+0 -0** | **+0 -0** |
 | Foreign-Services | **+0 -0** | **+0 -0** |
 | Foreign-Streaming | **+0 -0** | **+0 -0** |
-| Game | **+2 -0** | **+0 -0** |
+| Game | **+107 -0** | **+0 -0** |
 | Game-CN | **+0 -0** | **+0 -0** |
 | Game-Console | **+0 -0** | **+0 -0** |
 | GitHub | **+0 -0** | **+0 -0** |
@@ -50,7 +50,7 @@
 | Payment | **+0 -0** | **+0 -0** |
 | Private-Network | **+0 -0** | **+0 -0** |
 | SpeedTest | **+0 -0** | **+0 -0** |
-| Steam | **+0 -0** | **+0 -0** |
+| Steam | **+115 -0** | **+0 -0** |
 | Steam-CN | **+0 -0** | **+0 -0** |
 | Telegram | **+0 -0** | **+0 -0** |
 | X | **+0 -0** | **+0 -0** |
@@ -77,16 +77,16 @@
 
 | 平台 | 格式 | 🌐 域名规则 (点击下载) | 🔢 IP规则 (点击下载) |
 |:-----|:-----|:----- |:----- |
-| **Meta** | `.mrs` | [📥 `ai.mrs`](rules/meta/domain/ai.mrs) (295) | - (0) |
-| **Surge** | `.list` | [📥 `ai.list`](rules/surge/domain/ai.list) (295) | - (0) |
-| **Loon** | `.list` | [📥 `ai.list`](rules/loon/domain/ai.list) (295) | - (0) |
-| **Egern** | `.list` | [📥 `ai.list`](rules/egern/domain/ai.list) (295) | - (0) |
+| **Meta** | `.mrs` | [📥 `ai.mrs`](rules/meta/domain/ai.mrs) (299) | - (0) |
+| **Surge** | `.list` | [📥 `ai.list`](rules/surge/domain/ai.list) (299) | - (0) |
+| **Loon** | `.list` | [📥 `ai.list`](rules/loon/domain/ai.list) (299) | - (0) |
+| **Egern** | `.list` | [📥 `ai.list`](rules/egern/domain/ai.list) (299) | - (0) |
 
 **📥 规则源状态：**
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| QuixoticHeart-AI | ✅ | 290 |
+| QuixoticHeart-AI | ✅ | 293 |
 | Blackmatrix-Gemini | ✅ | 13 |
 
 ### 🏷️ Apple
@@ -104,12 +104,12 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| Blackmatrix-Apple | ✅ | 20 |
 | QuixoticHeart-AppleCN | ✅ | 169 |
-| Blackmatrix-AppleTV | ✅ | 7 |
-| Blackmatrix-AppStore | ✅ | 2 |
-| Blackmatrix-iCloud | ✅ | 61 |
 | Blackmatrix-AppleMusic | ✅ | 9 |
+| Blackmatrix-Apple | ✅ | 20 |
+| Blackmatrix-AppStore | ✅ | 2 |
+| Blackmatrix-AppleTV | ✅ | 7 |
+| Blackmatrix-iCloud | ✅ | 61 |
 
 ### 🏷️ Cloud-Services
 
@@ -143,36 +143,36 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| BiliBili | ✅ | 123 |
-| Alibaba | ✅ | 57 |
-| Tencent | ✅ | 20 |
 | WeChat | ✅ | 330 |
+| BiliBili | ✅ | 123 |
+| ByteDance | ✅ | 371 |
+| Alibaba | ✅ | 57 |
+| AliPay | ✅ | 21 |
+| Tencent | ✅ | 20 |
+| DouYin | ✅ | 13 |
+| XiaoHongShu | ✅ | 4 |
 | NetEase | ✅ | 146 |
 | Baidu | ✅ | 251 |
-| AliPay | ✅ | 21 |
 | Zhihu | ✅ | 7 |
-| ByteDance | ✅ | 371 |
 | Pinduoduo | ✅ | 3 |
-| Weibo | ✅ | 4 |
 | MeiTuan | ✅ | 7 |
+| Weibo | ✅ | 4 |
 | XianYu | ✅ | 16 |
-| DouYin | ✅ | 13 |
 | Keep | ✅ | 5 |
-| GaoDe | ✅ | 9 |
-| DouBan | ✅ | 3 |
-| Hupu | ✅ | 12 |
-| 115 | ✅ | 10 |
-| ChinaMobile | ✅ | 38 |
 | XieCheng | ✅ | 29 |
-| ChinaUnicom | ✅ | 34 |
-| Direct | ✅ | 231 |
+| DouBan | ✅ | 3 |
+| GaoDe | ✅ | 9 |
 | NGA | ✅ | 4 |
 | Kingsoft | ✅ | 256 |
-| ASN-China | ✅ | 5076 |
-| China | ✅ | 32 |
-| XiaoHongShu | ✅ | 4 |
+| 115 | ✅ | 10 |
+| Hupu | ✅ | 12 |
+| ChinaMobile | ✅ | 38 |
+| ChinaUnicom | ✅ | 34 |
+| Direct | ✅ | 231 |
 | ChinaMedia | ✅ | 405 |
 | ChinaTelecom | ✅ | 83 |
+| China | ✅ | 32 |
+| ASN-China | ✅ | 5076 |
 | ChinaIPsBGP | ✅ | 3916 |
 
 ### 🏷️ Crypto
@@ -260,15 +260,15 @@
 |:-------|:-----|----------:|
 | Blackmatrix-Discord | ✅ | 29 |
 | Blackmatrix-Reddit | ✅ | 8 |
-| Blackmatrix-TikTok | ✅ | 34 |
 | Blackmatrix-Line | ✅ | 24 |
-| Blackmatrix-LinkedIn | ✅ | 12 |
-| Blackmatrix-Global | ✅ | 155 |
 | Blackmatrix-Tumblr | ✅ | 3 |
-| Blackmatrix-Dropbox | ✅ | 17 |
-| Blackmatrix-Proxy | ✅ | 126 |
-| Blackmatrix-Notion | ✅ | 6 |
 | Blackmatrix-Pinterest | ✅ | 23 |
+| Blackmatrix-Dropbox | ✅ | 17 |
+| Blackmatrix-Global | ✅ | 155 |
+| Blackmatrix-TikTok | ✅ | 34 |
+| Blackmatrix-LinkedIn | ✅ | 12 |
+| Blackmatrix-Notion | ✅ | 6 |
+| Blackmatrix-Proxy | ✅ | 126 |
 
 ### 🏷️ Foreign-Streaming
 
@@ -285,19 +285,19 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| Blackmatrix-Netflix | ✅ | 1156 |
 | Blackmatrix-Disney | ✅ | 172 |
-| Blackmatrix-Spotify | ✅ | 29 |
+| Blackmatrix-Netflix | ✅ | 1156 |
 | Blackmatrix-GlobalMedia | ✅ | 951 |
-| Blackmatrix-PrimeVideo | ✅ | 16 |
-| Blackmatrix-HBO | ✅ | 47 |
-| Blackmatrix-Twitch | ✅ | 21 |
-| Blackmatrix-Bahamut | ✅ | 7 |
-| Blackmatrix-AbemaTV | ✅ | 23 |
-| Blackmatrix-Niconico | ✅ | 9 |
-| Blackmatrix-KKTV | ✅ | 4 |
+| Blackmatrix-Spotify | ✅ | 29 |
 | Blackmatrix-Hulu | ✅ | 58 |
+| Blackmatrix-PrimeVideo | ✅ | 16 |
+| Blackmatrix-Niconico | ✅ | 9 |
+| Blackmatrix-AbemaTV | ✅ | 23 |
+| Blackmatrix-Twitch | ✅ | 21 |
 | Blackmatrix-LineTV | ✅ | 8 |
+| Blackmatrix-KKTV | ✅ | 4 |
+| Blackmatrix-HBO | ✅ | 47 |
+| Blackmatrix-Bahamut | ✅ | 7 |
 
 ### 🏷️ Game
 
@@ -305,22 +305,22 @@
 
 | 平台 | 格式 | 🌐 域名规则 (点击下载) | 🔢 IP规则 (点击下载) |
 |:-----|:-----|:----- |:----- |
-| **Meta** | `.mrs` | [📥 `game.mrs`](rules/meta/domain/game.mrs) (1242) | [📥 `game.mrs`](rules/meta/ipcidr/game.mrs) (58) |
-| **Surge** | `.list` | [📥 `game.list`](rules/surge/domain/game.list) (1242) | [📥 `game.list`](rules/surge/ipcidr/game.list) (58) |
-| **Loon** | `.list` | [📥 `game.list`](rules/loon/domain/game.list) (1242) | [📥 `game.list`](rules/loon/ipcidr/game.list) (58) |
-| **Egern** | `.list` | [📥 `game.list`](rules/egern/domain/game.list) (1242) | [📥 `game.list`](rules/egern/ipcidr/game.list) (58) |
+| **Meta** | `.mrs` | [📥 `game.mrs`](rules/meta/domain/game.mrs) (1349) | [📥 `game.mrs`](rules/meta/ipcidr/game.mrs) (58) |
+| **Surge** | `.list` | [📥 `game.list`](rules/surge/domain/game.list) (1349) | [📥 `game.list`](rules/surge/ipcidr/game.list) (58) |
+| **Loon** | `.list` | [📥 `game.list`](rules/loon/domain/game.list) (1349) | [📥 `game.list`](rules/loon/ipcidr/game.list) (58) |
+| **Egern** | `.list` | [📥 `game.list`](rules/egern/domain/game.list) (1349) | [📥 `game.list`](rules/egern/ipcidr/game.list) (58) |
 
 **📥 规则源状态：**
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| Blackmatrix-Blizzard | ✅ | 62 |
 | Blackmatrix-Game | ✅ | 612 |
-| Blackmatrix-EA | ✅ | 165 |
-| QuixoticHeart-Games | ✅ | 1213 |
+| QuixoticHeart-Games | ✅ | 1320 |
+| Blackmatrix-Epic | ✅ | 15 |
 | Blackmatrix-Ubisoft | ✅ | 1 |
 | Blackmatrix-Riot | ✅ | 55 |
-| Blackmatrix-Epic | ✅ | 15 |
+| Blackmatrix-Blizzard | ✅ | 62 |
+| Blackmatrix-EA | ✅ | 165 |
 
 ### 🏷️ Game-CN
 
@@ -367,8 +367,8 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| Blackmatrix-Atlassian | ✅ | 5 |
 | Blackmatrix-GitHub | ✅ | 31 |
+| Blackmatrix-Atlassian | ✅ | 5 |
 | Blackmatrix-GitLab | ✅ | 6 |
 
 ### 🏷️ Google
@@ -386,8 +386,8 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| Blackmatrix-Google | ✅ | 695 |
 | Blackmatrix-GoogleDrive | ✅ | 5 |
+| Blackmatrix-Google | ✅ | 695 |
 
 ### 🏷️ Meta
 
@@ -422,8 +422,8 @@
 
 | 源名称 | 状态 | 获取规则数 |
 |:-------|:-----|----------:|
-| Blackmatrix-Microsoft | ✅ | 668 |
 | Blackmatrix-OneDrive | ✅ | 16 |
+| Blackmatrix-Microsoft | ✅ | 668 |
 | Blackmatrix-Teams | ✅ | 4 |
 
 ### 🏷️ Payment
@@ -483,10 +483,10 @@
 
 | 平台 | 格式 | 🌐 域名规则 (点击下载) | 🔢 IP规则 (点击下载) |
 |:-----|:-----|:----- |:----- |
-| **Meta** | `.mrs` | [📥 `steam.mrs`](rules/meta/domain/steam.mrs) (356) | [📥 `steam.mrs`](rules/meta/ipcidr/steam.mrs) (12) |
-| **Surge** | `.list` | [📥 `steam.list`](rules/surge/domain/steam.list) (356) | [📥 `steam.list`](rules/surge/ipcidr/steam.list) (12) |
-| **Loon** | `.list` | [📥 `steam.list`](rules/loon/domain/steam.list) (356) | [📥 `steam.list`](rules/loon/ipcidr/steam.list) (12) |
-| **Egern** | `.list` | [📥 `steam.list`](rules/egern/domain/steam.list) (356) | [📥 `steam.list`](rules/egern/ipcidr/steam.list) (12) |
+| **Meta** | `.mrs` | [📥 `steam.mrs`](rules/meta/domain/steam.mrs) (471) | [📥 `steam.mrs`](rules/meta/ipcidr/steam.mrs) (12) |
+| **Surge** | `.list` | [📥 `steam.list`](rules/surge/domain/steam.list) (471) | [📥 `steam.list`](rules/surge/ipcidr/steam.list) (12) |
+| **Loon** | `.list` | [📥 `steam.list`](rules/loon/domain/steam.list) (471) | [📥 `steam.list`](rules/loon/ipcidr/steam.list) (12) |
+| **Egern** | `.list` | [📥 `steam.list`](rules/egern/domain/steam.list) (471) | [📥 `steam.list`](rules/egern/ipcidr/steam.list) (12) |
 
 **📥 规则源状态：**
 
@@ -494,7 +494,7 @@
 |:-------|:-----|----------:|
 | Blackmatrix-Steam | ✅ | 69 |
 | Blackmatrix-SteamCN | ✅ | 17 |
-| QuixoticHeart-GamesCN | ✅ | 293 |
+| QuixoticHeart-GamesCN | ✅ | 406 |
 
 ### 🏷️ Steam-CN
 
