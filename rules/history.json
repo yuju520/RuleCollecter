@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-29T03:46:34.657957+00:00",
+  "last_update": "2026-12-30T01:57:00.197085+00:00",
   "categories": {
     "diy_direct": {
       "domain": [
@@ -11904,6 +11904,7 @@
         "DOMAIN,production-openaicom-storage.azureedge.net",
         "DOMAIN,robinfrontend-pa.googleapis.com",
         "DOMAIN,servd-anthropic-website.b-cdn.net",
+        "DOMAIN,stitch.googleapis.com",
         "DOMAIN,sydney.bing.com",
         "DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com",
         "DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com",
@@ -12116,6 +12117,7 @@
         "DOMAIN-SUFFIX,smoot.apple.com",
         "DOMAIN-SUFFIX,sora.com",
         "DOMAIN-SUFFIX,spicywriter.com",
+        "DOMAIN-SUFFIX,stitch.google.com",
         "DOMAIN-SUFFIX,stitch.withgoogle.com",
         "DOMAIN-SUFFIX,suno.ai",
         "DOMAIN-SUFFIX,suno.com",
