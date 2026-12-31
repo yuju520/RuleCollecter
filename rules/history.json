@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-30T01:57:00.197085+00:00",
+  "last_update": "2026-12-31T01:45:54.431781+00:00",
   "categories": {
     "diy_direct": {
       "domain": [
@@ -12029,6 +12029,7 @@
         "DOMAIN-SUFFIX,generativeai.google",
         "DOMAIN-SUFFIX,generativelanguage.googleapis.com",
         "DOMAIN-SUFFIX,githubcopilot.com",
+        "DOMAIN-SUFFIX,google.ai",
         "DOMAIN-SUFFIX,grazie.ai",
         "DOMAIN-SUFFIX,grazie.aws.intellij.net",
         "DOMAIN-SUFFIX,grok.com",
